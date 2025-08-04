@@ -1,0 +1,11 @@
+pip
+ruff
+pytest
+databricks-connect
+pandas
+dbt-core
+dbt-databricks
+databricks-sdk[notebook]
+ipykernel
+nbformat
+nbstripout
